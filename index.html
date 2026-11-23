@@ -4,10 +4,10 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>ずっと一緒。よくある質問・お問い合わせ</title>
-<meta name="description" content="連れ歩きギミック「ずっと一緒。」のよくある質問と、お問い合わせ方法です。キプフェル・まめひなた／ネコチヤンから選べます。">
+<meta name="description" content="連れ歩きギミック「ずっと一緒。」のよくある質問と、お問い合わせ方法です。キプフェル・まめひなた／ネコチヤン／はむから選べます。">
 <meta property="og:type" content="website">
 <meta property="og:title" content="ずっと一緒。よくある質問・お問い合わせ">
-<meta property="og:description" content="連れ歩きギミック「ずっと一緒。」のよくある質問と、お問い合わせ方法です。キプフェル・まめひなた／ネコチヤンから選べます。">
+<meta property="og:description" content="連れ歩きギミック「ずっと一緒。」のよくある質問と、お問い合わせ方法です。キプフェル・まめひなた／ネコチヤン／はむから選べます。">
 <meta name="twitter:card" content="summary">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -163,10 +163,14 @@ footer .links { display: flex; flex-wrap: wrap; gap: 6px 16px; }
   .jump a, .shop { transition: border-color .15s, color .15s, filter .15s; }
 }
 
-/* ---- カテゴリ（キプフェル・まめひなた／ネコチヤン）: 質問ページのいちばん上 ---- */
+/* ---- カテゴリ（キプフェル・まめひなた／ネコチヤン／はむ）: 質問ページのいちばん上 ---- */
 .catnav { display: flex; flex-direction: column; gap: 8px; margin-bottom: 18px; }
 .catnav .label { font-size: 0.85rem; color: var(--muted); }
-.catnav .tabs { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; }
+.catnav .tabs { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 8px; }
+@media (max-width: 34rem) {   /* スマホ: キプフェル・まめひなた を上に 1 行、ネコチヤン・はむ を下に並べる */
+  .catnav .tabs { grid-template-columns: 1fr 1fr; }
+  .catnav .tabs a:first-child { grid-column: 1 / -1; }
+}
 .catnav .tabs a {
   display: flex; flex-direction: column; gap: 2px; min-width: 0; text-decoration: none; color: var(--ink);
   background: var(--surface); border: 1px solid var(--line); border-radius: 14px; padding: 10px 14px;
@@ -213,8 +217,9 @@ footer .links { display: flex; flex-wrap: wrap; gap: 6px 16px; }
     <nav class="pick" aria-label="カテゴリ">
       <a href="kipfel-mamehinata.html"><span class="name"><span class="nw">キプフェル・</span><span class="nw">まめひなた</span></span><span class="desc"><span class="nw">キプフェル版・</span><span class="nw">まめひなた版・</span><span class="nw">セット</span><span class="nw">（まめキプ連れ歩きギミック）</span></span><span class="go" aria-hidden="true">→</span></a>
       <a href="nekochiyan.html"><span class="name">ネコチヤン</span><span class="desc"><span class="nw">ネコチヤン版</span><span class="nw">（ネコチヤン連れ歩きギミック）</span></span><span class="go" aria-hidden="true">→</span></a>
+      <a href="hamu.html"><span class="name">はむ</span><span class="desc"><span class="nw">はむ版</span><span class="nw">（はむ連れ歩きギミック）</span></span><span class="go" aria-hidden="true">→</span></a>
     </nav>
-    <p class="hint">両方使っているときは、困っているキャラクターの方を選んでください。お問い合わせ方法は、それぞれのページのいちばん下にあります。</p>
+    <p class="hint">いくつか使っているときは、困っているキャラクターの方を選んでください。お問い合わせ方法は、それぞれのページのいちばん下にあります。</p>
   </section>
 
   <footer>
