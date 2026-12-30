@@ -9,6 +9,8 @@
 <meta property="og:title" content="ずっと一緒。よくある質問（にゃにゃまる）">
 <meta property="og:description" content="連れ歩きギミック「ずっと一緒。」にゃにゃまる版のよくある質問と、お問い合わせ方法です。">
 <meta name="twitter:card" content="summary">
+<link rel="alternate" hreflang="ja" href="https://hollowhao.github.io/zutto-issho/nyanya.html">
+<link rel="alternate" hreflang="en" href="https://hollowhao.github.io/zutto-issho/en/nyanya.html">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Zen+Maru+Gothic:wght@500;700&family=BIZ+UDPGothic:wght@400;700&family=BIZ+UDGothic&display=swap">
@@ -203,12 +205,21 @@ footer .links { display: flex; flex-wrap: wrap; gap: 6px 16px; }
 @media (prefers-reduced-motion: no-preference) {
   .catnav .tabs a, .pick a { transition: border-color .15s, background-color .15s; }
 }
+
+/* ---- 言語の切り替え（日本語 / English）: いちばん上の右 ---- */
+.lang { align-self: flex-end; display: inline-flex; align-items: center; gap: 2px; padding: 3px; margin-bottom: -6px;
+  background: var(--surface); border: 1px solid var(--line); border-radius: 999px; font-size: 0.82rem; line-height: 1; }
+.lang svg { width: 15px; height: 15px; margin: 0 3px 0 8px; color: var(--muted); flex: none; }
+.lang a { color: var(--muted); text-decoration: none; padding: 7px 12px; border-radius: 999px; }
+.lang a:hover { color: var(--accent); }
+.lang a[aria-current="true"] { background: var(--accent-soft); color: var(--accent); font-weight: 700; }
 </style>
 </head>
 <body>
 <div class="wrap">
 
   <header class="hero">
+    <nav class="lang" aria-label="言語"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.4 2.5 3.6 5.5 3.6 9s-1.2 6.5-3.6 9c-2.4-2.5-3.6-5.5-3.6-9s1.2-6.5 3.6-9z"/></svg><a href="nyanya.html" lang="ja" hreflang="ja" aria-current="true">日本語</a><a href="en/nyanya.html" lang="en" hreflang="en">English</a></nav>
     <nav class="catnav" aria-label="カテゴリ">
       <span class="label">カテゴリ</span>
       <div class="tabs">
@@ -425,7 +436,7 @@ footer .links { display: flex; flex-wrap: wrap; gap: 6px 16px; }
       <a href="https://hollowhao.booth.pm/" target="_blank" rel="noopener">BOOTH</a>
       <a href="https://x.com/hollowhao" target="_blank" rel="noopener">X @hollowhao</a>
     </div>
-    <p>Ver1.0.0 時点の内容です。</p>
+    <p>Ver1.0.1 時点の内容です。</p>
   </footer>
 </div>
 
