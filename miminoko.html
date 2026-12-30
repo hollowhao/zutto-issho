@@ -166,15 +166,11 @@ footer .links { display: flex; flex-wrap: wrap; gap: 6px 16px; }
   .jump a, .shop { transition: border-color .15s, color .15s, filter .15s; }
 }
 
-/* ---- カテゴリ（キプフェル・まめひなた／ネコチヤン／はむ／みみのこ／ムルル）: 質問ページのいちばん上 ---- */
+/* ---- カテゴリ（キプフェル・まめひなた／ネコチヤン／はむ／みみのこ／ムルル／にゃにゃまる）: 質問ページのいちばん上 ---- */
 .catnav { display: flex; flex-direction: column; gap: 8px; margin-bottom: 18px; }
 .catnav .label { font-size: 0.85rem; color: var(--muted); }
-.catnav .tabs { display: grid; grid-template-columns: minmax(0, 1.7fr) repeat(4, minmax(0, 1fr)); gap: 8px; }
-@media (max-width: 48rem) {   /* 画面がせまいとき: キプフェル・まめひなた を上に 1 行、ネコチヤン・はむ・みみのこ・ムルル を下に並べる */
-  .catnav .tabs { grid-template-columns: repeat(4, minmax(0, 1fr)); }
-  .catnav .tabs a:first-child { grid-column: 1 / -1; }
-}
-@media (max-width: 33rem) {   /* スマホ: 下の 4 つは 2 つずつ並べる（名前の途中で折り返さない） */
+.catnav .tabs { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 8px; }   /* 3 つずつ 2 行 */
+@media (max-width: 33rem) {   /* スマホ: 2 つずつ 3 行（名前の途中で折り返さない） */
   .catnav .tabs { grid-template-columns: repeat(2, minmax(0, 1fr)); }
 }
 .catnav .tabs a {
@@ -221,6 +217,7 @@ footer .links { display: flex; flex-wrap: wrap; gap: 6px 16px; }
         <a href="hamu.html"><span>はむ</span><small>はむ版</small></a>
         <a href="miminoko.html" aria-current="page"><span>みみのこ</span><small>みみのこ版</small></a>
         <a href="mururu.html"><span>ムルル</span><small>ムルル版</small></a>
+        <a href="nyanya.html"><span>にゃにゃまる</span><small>にゃにゃまる版</small></a>
       </div>
     </nav>
     <h1>ずっと一緒。<span class="sub">よくある質問・お問い合わせ</span></h1>
