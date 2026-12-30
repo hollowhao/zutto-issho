@@ -1,0 +1,495 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>ずっと一緒。 FAQ (NyaNyaMaru)</title>
+<meta name="description" content="FAQ and contact information for the NyaNyaMaru edition of the companion gimmick 「ずっと一緒。」 (Zutto Issho).">
+<meta property="og:type" content="website">
+<meta property="og:title" content="ずっと一緒。 FAQ (NyaNyaMaru)">
+<meta property="og:description" content="FAQ and contact information for the NyaNyaMaru edition of the companion gimmick 「ずっと一緒。」 (Zutto Issho).">
+<meta name="twitter:card" content="summary">
+<link rel="alternate" hreflang="ja" href="https://hollowhao.github.io/zutto-issho/nyanya.html">
+<link rel="alternate" hreflang="en" href="https://hollowhao.github.io/zutto-issho/en/nyanya.html">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Zen+Maru+Gothic:wght@500;700&family=BIZ+UDPGothic:wght@400;700&family=BIZ+UDGothic&display=swap">
+<style>
+/* Layout: 1 列の読み物（最大 46rem）。見出し → 確認リスト → キーワードで絞れる質問（分類ごと）→ 問い合わせカード → フッター */
+:root {
+  color-scheme: light;
+  --bg: #F2F6F1;
+  --surface: #FFFFFF;
+  --ink: #1C2620;
+  --muted: #5A6960;
+  --line: #D6E1D8;
+  --accent: #2C7653;
+  --accent-ink: #FFFFFF;
+  --accent-soft: #E0EEE5;
+  --note: #855510;
+  --note-soft: #FBF0DC;
+  --font-display: "Zen Maru Gothic", "Hiragino Maru Gothic ProN", "BIZ UDPGothic", sans-serif;
+  --font-body: "BIZ UDPGothic", "Hiragino Sans", "Noto Sans JP", "Yu Gothic", "Meiryo", sans-serif;
+  --font-mono: "BIZ UDGothic", "Osaka-Mono", "MS Gothic", ui-monospace, monospace;
+}
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    --bg: #101612; --surface: #172019; --ink: #E3ECE5; --muted: #9AA9A0; --line: #28342C;
+    --accent: #6AC398; --accent-ink: #0D1912; --accent-soft: #1C2B23; --note: #E6B66A; --note-soft: #2A2216;
+    color-scheme: dark;
+  }
+}
+:root[data-theme="dark"] {
+  --bg: #101612; --surface: #172019; --ink: #E3ECE5; --muted: #9AA9A0; --line: #28342C;
+  --accent: #6AC398; --accent-ink: #0D1912; --accent-soft: #1C2B23; --note: #E6B66A; --note-soft: #2A2216;
+  color-scheme: dark;
+}
+
+* { box-sizing: border-box; }
+html { -webkit-text-size-adjust: 100%; padding-top: env(safe-area-inset-top, 0px); padding-bottom: env(safe-area-inset-bottom, 0px); }
+[hidden] { display: none !important; }
+body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--ink);
+  font-family: var(--font-body);
+  font-size: 16px;
+  line-height: 1.8;
+  padding-left: max(16px, env(safe-area-inset-left, 0px));
+  padding-right: max(16px, env(safe-area-inset-right, 0px));
+  padding-block: 40px 56px;
+}
+.wrap { max-width: 46rem; margin: 0 auto; display: flex; flex-direction: column; gap: 56px; }
+a { color: var(--accent); text-underline-offset: 3px; }
+a:focus-visible, button:focus-visible, summary:focus-visible, input:focus-visible {
+  outline: 2px solid var(--accent); outline-offset: 3px; border-radius: 6px;
+}
+h1, h2, h3 { font-family: var(--font-display); text-wrap: balance; margin: 0; line-height: 1.4; }
+h2 { font-size: 1.45rem; font-weight: 700; }
+h3 { font-size: 0.95rem; font-weight: 700; color: var(--muted); letter-spacing: 0.06em; }
+p { margin: 0; }
+
+/* ---- 見出し ---- */
+.hero { display: flex; flex-direction: column; gap: 14px; }
+h1 { font-size: clamp(2rem, 7vw, 2.8rem); font-weight: 700; }
+h1 .sub { display: block; font-size: 0.5em; font-weight: 500; color: var(--muted); margin-top: 4px; }
+.steps { display: flex; gap: 10px; align-items: center; height: 22px; }
+.steps i { display: block; width: 9px; height: 13px; border-radius: 50%; background: var(--accent); }
+.steps i:nth-child(odd) { transform: translateY(-4px) rotate(-12deg); }
+.steps i:nth-child(even) { transform: translateY(4px) rotate(12deg); }
+.steps i:nth-child(1) { opacity: .18; } .steps i:nth-child(2) { opacity: .28; } .steps i:nth-child(3) { opacity: .4; }
+.steps i:nth-child(4) { opacity: .55; } .steps i:nth-child(5) { opacity: .7; } .steps i:nth-child(6) { opacity: .85; }
+.lead { max-width: 38rem; }
+.jump { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 6px; }
+.jump a {
+  text-decoration: none; color: var(--ink); background: var(--surface); border: 1px solid var(--line);
+  padding: 6px 14px; border-radius: 999px; font-size: 0.9rem;
+}
+.jump a:hover { border-color: var(--accent); color: var(--accent); }
+
+/* ---- メニューの場所（Unity のメニュー表記） ---- */
+.path {
+  font-family: var(--font-mono); font-size: 0.85em; white-space: nowrap;
+  background: var(--accent-soft); color: var(--ink); padding: 1px 8px; border-radius: 6px;
+}
+.path .sep { color: var(--accent); margin: 0 0.25em; }
+@media (max-width: 30rem) {   /* スマホ: 長いメニューの場所は「（」の前などで折り返す（横にはみ出さない） */
+  .path { white-space: normal; word-break: keep-all; overflow-wrap: anywhere; -webkit-box-decoration-break: clone; box-decoration-break: clone; }
+}
+.ui { font-weight: 700; }
+
+/* ---- 確認リスト ---- */
+.section { display: flex; flex-direction: column; gap: 16px; }
+.section > p { color: var(--muted); }
+.checks { list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column; gap: 4px; }
+.checks label { display: flex; gap: 12px; align-items: flex-start; padding: 8px 0; cursor: pointer; }
+.checks input { width: 20px; height: 20px; margin: 4px 0 0; accent-color: var(--accent); flex: 0 0 auto; }
+.checks input:checked + span { color: var(--muted); }
+
+/* ---- よくある質問 ---- */
+.search { display: flex; flex-direction: column; gap: 6px; }
+.search label { font-size: 0.85rem; color: var(--muted); }
+.search input {
+  width: 100%; font: inherit; color: var(--ink); background: var(--surface);
+  border: 1px solid var(--line); border-radius: 12px; padding: 10px 14px;
+}
+.search input::placeholder { color: var(--muted); opacity: .8; }
+.cats { display: flex; flex-direction: column; gap: 32px; }
+.cat { display: flex; flex-direction: column; gap: 8px; }
+.qa { border-top: 1px solid var(--line); }
+.qa:last-child { border-bottom: 1px solid var(--line); }
+summary {
+  list-style: none; cursor: pointer; display: flex; gap: 12px; align-items: flex-start;
+  padding: 14px 0; font-weight: 700;
+}
+summary::-webkit-details-marker { display: none; }
+summary .q { font-family: var(--font-display); color: var(--accent); flex: 0 0 auto; line-height: 1.8; }
+summary .t { flex: 1 1 auto; min-width: 0; }
+summary::after {
+  content: "+"; flex: 0 0 auto; font-family: var(--font-display); color: var(--muted);
+  width: 1.2em; text-align: center; line-height: 1.8;
+}
+details[open] > summary::after { content: "−"; }
+.a { padding: 0 0 18px 1.75em; display: flex; flex-direction: column; gap: 8px; min-width: 0; }
+.nohit { background: var(--note-soft); color: var(--ink); border-radius: 12px; padding: 12px 16px; }
+
+/* ---- お問い合わせ ---- */
+.contact {
+  background: var(--surface); border: 1px solid var(--line); border-radius: 20px;
+  padding: 28px clamp(18px, 4vw, 32px); display: flex; flex-direction: column; gap: 20px;
+}
+.flow { margin: 0; padding-left: 1.4em; display: flex; flex-direction: column; gap: 6px; }
+.flow li::marker { font-family: var(--font-display); color: var(--accent); font-weight: 700; }
+.shop {
+  align-self: flex-start; display: inline-flex; gap: 8px; align-items: center; text-decoration: none;
+  background: var(--accent); color: var(--accent-ink); padding: 10px 18px; border-radius: 999px; font-weight: 700;
+}
+.shop:hover { filter: brightness(1.06); }
+.tpl { border: 1px solid var(--line); border-radius: 14px; overflow: hidden; min-width: 0; }
+.tpl-head {
+  display: flex; justify-content: space-between; align-items: center; gap: 12px; flex-wrap: wrap;
+  padding: 10px 14px; background: var(--accent-soft); font-size: 0.9rem; font-weight: 700;
+}
+.tpl-head button {
+  font: inherit; font-weight: 700; cursor: pointer; color: var(--accent-ink); background: var(--accent);
+  border: 0; border-radius: 999px; padding: 6px 16px;
+}
+.tpl pre {
+  margin: 0; padding: 14px 16px; font-family: var(--font-mono); font-size: 0.88rem; line-height: 1.9;
+  white-space: pre-wrap; word-break: break-word; overflow-x: auto; color: var(--ink); background: var(--surface);
+}
+.notes { margin: 0; padding-left: 1.2em; display: flex; flex-direction: column; gap: 6px; color: var(--muted); font-size: 0.92rem; }
+.notes strong { color: var(--ink); }
+
+footer { color: var(--muted); font-size: 0.85rem; display: flex; flex-direction: column; gap: 4px; border-top: 1px solid var(--line); padding-top: 20px; }
+footer .links { display: flex; flex-wrap: wrap; gap: 6px 16px; }
+
+@media (prefers-reduced-motion: no-preference) {
+  .jump a, .shop { transition: border-color .15s, color .15s, filter .15s; }
+}
+
+/* ---- カテゴリ（キプフェル・まめひなた／ネコチヤン／はむ／みみのこ／ムルル／にゃにゃまる）: 質問ページのいちばん上 ---- */
+.catnav { display: flex; flex-direction: column; gap: 8px; margin-bottom: 18px; }
+.catnav .label { font-size: 0.85rem; color: var(--muted); }
+.catnav .tabs { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 8px; }   /* 3 つずつ 2 行 */
+@media (max-width: 33rem) {   /* スマホ: 2 つずつ 3 行（名前の途中で折り返さない） */
+  .catnav .tabs { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+.catnav .tabs a {
+  display: flex; flex-direction: column; gap: 2px; min-width: 0; text-decoration: none; color: var(--ink);
+  background: var(--surface); border: 1px solid var(--line); border-radius: 14px; padding: 10px 14px;
+  font-family: var(--font-display); font-weight: 700; line-height: 1.4;
+}
+.catnav .tabs a small { font-family: var(--font-body); font-weight: 400; font-size: 0.78rem; color: var(--muted); }
+.catnav .tabs a:hover { border-color: var(--accent); }
+.catnav .tabs a[aria-current="page"] { background: var(--accent); border-color: var(--accent); color: var(--accent-ink); }
+.catnav .tabs a[aria-current="page"] small { color: var(--accent-ink); opacity: .85; }
+.badge {
+  align-self: flex-start; font-size: 0.85rem; font-weight: 700; color: var(--accent);
+  background: var(--accent-soft); padding: 2px 12px; border-radius: 999px;
+}
+
+/* ---- トップ: カテゴリを選ぶ ---- */
+.pick { display: grid; gap: 14px; }
+.pick a {
+  display: grid; grid-template-columns: 1fr auto; align-items: center; gap: 4px 16px;
+  text-decoration: none; color: var(--ink); background: var(--surface); border: 1px solid var(--line);
+  border-radius: 20px; padding: 22px clamp(18px, 4vw, 28px);
+}
+.pick a:hover { border-color: var(--accent); }
+.pick .name { font-family: var(--font-display); font-weight: 700; font-size: 1.35rem; line-height: 1.4; }
+.pick .desc { grid-column: 1; color: var(--muted); font-size: 0.92rem; }
+.pick .go { grid-column: 2; grid-row: 1 / span 2; font-family: var(--font-display); color: var(--accent); font-size: 1.4rem; }
+.hint { color: var(--muted); font-size: 0.92rem; }
+.nw { display: inline-block; }   /* 言葉の途中で折り返さない（・のあとで折り返す） */
+@media (prefers-reduced-motion: no-preference) {
+  .catnav .tabs a, .pick a { transition: border-color .15s, background-color .15s; }
+}
+
+/* ---- 言語の切り替え（日本語 / English）: いちばん上の右 ---- */
+.lang { align-self: flex-end; display: inline-flex; align-items: center; gap: 2px; padding: 3px; margin-bottom: -6px;
+  background: var(--surface); border: 1px solid var(--line); border-radius: 999px; font-size: 0.82rem; line-height: 1; }
+.lang svg { width: 15px; height: 15px; margin: 0 3px 0 8px; color: var(--muted); flex: none; }
+.lang a { color: var(--muted); text-decoration: none; padding: 7px 12px; border-radius: 999px; }
+.lang a:hover { color: var(--accent); }
+.lang a[aria-current="true"] { background: var(--accent-soft); color: var(--accent); font-weight: 700; }
+</style>
+</head>
+<body>
+<div class="wrap">
+
+  <header class="hero">
+    <nav class="lang" aria-label="Language"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.4 2.5 3.6 5.5 3.6 9s-1.2 6.5-3.6 9c-2.4-2.5-3.6-5.5-3.6-9s1.2-6.5 3.6-9z"/></svg><a href="../nyanya.html" lang="ja" hreflang="ja">日本語</a><a href="nyanya.html" lang="en" hreflang="en" aria-current="true">English</a></nav>
+    <nav class="catnav" aria-label="Category">
+      <span class="label">Category</span>
+      <div class="tabs">
+        <a href="kipfel-mamehinata.html"><span><span class="nw">Kipfel &amp;</span> <span class="nw">Mamehinata</span></span><small><span class="nw">Kipfel ·</span> <span class="nw">Mamehinata ·</span> <span class="nw">Set</span></small></a>
+        <a href="nekochiyan.html"><span>Nekochiyan</span><small>Nekochiyan edition</small></a>
+        <a href="hamu.html"><span>hamu</span><small>hamu edition</small></a>
+        <a href="miminoko.html"><span>Miminoko</span><small>Miminoko edition</small></a>
+        <a href="mururu.html"><span>Mururu</span><small>Mururu edition</small></a>
+        <a href="nyanya.html" aria-current="page"><span>NyaNyaMaru</span><small>NyaNyaMaru edition</small></a>
+      </div>
+    </nav>
+    <h1>ずっと一緒。<span class="sub">FAQ &amp; Contact</span></h1>
+    <div class="steps" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i></div>
+    <p class="badge">For NyaNyaMaru</p>
+    <p class="lead">If you run into trouble, look for an answer on this page first. If that doesn't solve it, contact us via BOOTH as described at the bottom. The gimmick's menus and buttons in Unity are in Japanese, so this page shows them as they appear, with English in parentheses.</p>
+    <nav class="jump" aria-label="On this page">
+      <a href="#check">Before contacting us</a>
+      <a href="#faq">FAQ</a>
+      <a href="#contact">How to contact us</a>
+    </nav>
+  </header>
+
+  <section class="section" id="check" aria-labelledby="check-h">
+    <h2 id="check-h">Before contacting us</h2>
+    <p>These are the most common causes of problems. Please check whether any of them apply.</p>
+    <ul class="checks">
+      <li><label><input type="checkbox" id="c1"><span>Using it on the PC version of VRChat (Quest, Android and iOS are not supported)</span></label></li>
+      <li><label><input type="checkbox" id="c2"><span>NyaNyaMaru is in the same project</span></label></li>
+      <li><label><input type="checkbox" id="c3"><span>VRChat SDK - Avatars 3.7 or later and Modular Avatar 1.10 or later are installed via VCC</span></label></li>
+      <li><label><input type="checkbox" id="c4"><span>Using the NyaNyaMaru edition's setup window (<span class="path">Tools<span class="sep">›</span>連れ歩きギミック<span class="sep">›</span>導入する（にゃにゃまる）</span>)</span></label></li>
+      <li><label><input type="checkbox" id="c5"><span>Pressed <span class="ui">「更新する」</span> (Update) in the setup window after changing outfits or installing a new version</span></label></li>
+      <li><label><input type="checkbox" id="c6"><span>Waited for installing / 「更新する」 (Update) to finish (it can take a few minutes)</span></label></li>
+      <li><label><input type="checkbox" id="c7"><span>The unitypackage file name hasn't been changed to Japanese</span></label></li>
+      <li><label><input type="checkbox" id="c8"><span>The outfits and accessories are made for NyaNyaMaru (unsupported items may not fit properly)</span></label></li>
+    </ul>
+  </section>
+
+  <section class="section" id="faq" aria-labelledby="faq-h">
+    <h2 id="faq-h">Frequently asked questions</h2>
+    <div class="search">
+      <label for="q">Search by keyword</label>
+      <input id="q" type="search" placeholder="e.g. Install, bipedal, tail" autocomplete="off">
+    </div>
+    <p class="nohit" id="nohit" hidden>Nothing found. Try different words, or contact us as described in “How to contact us” below.</p>
+
+    <div class="cats">
+      <div class="cat">
+        <h3>Installing &amp; importing</h3>
+        <div>
+          <details class="qa"><summary><span class="q">Q</span><span class="t">I can't import the unitypackage (“Couldn't decompress package” appears)</span></summary>
+            <div class="a"><p>If the file name is changed to Japanese, Unity can't read it. Import it with the name it had when you downloaded it (Pet_Nyanya_Ver…).</p></div></details>
+          <details class="qa"><summary><span class="q">Q</span><span class="t">The setup window won't open</span></summary>
+            <div class="a"><p>Open it from Unity's top menu: <span class="path">Tools<span class="sep">›</span>連れ歩きギミック<span class="sep">›</span>導入する（にゃにゃまる）</span> (Tools › Companion Gimmick › Install (NyaNyaMaru)). 「導入する」 entries without 「（にゃにゃまる）」, or with another character's name, are the setup windows for other editions.</p>
+            <p>If the menu itself doesn't appear, check the Console for red errors. VRChat SDK - Avatars 3.7 or later and Modular Avatar 1.10 or later must be installed via VCC.</p></div></details>
+          <details class="qa"><summary><span class="q">Q</span><span class="t">Installing / 「更新する」 (Update) doesn't finish (Unity looks frozen)</span></summary>
+            <div class="a"><p>The NyaNyaMaru edition creates NyaNyaMaru's motions during installation, so it can take a few minutes. Even if Unity looks frozen, please wait.</p></div></details>
+          <details class="qa"><summary><span class="q">Q</span><span class="t">NyaNyaMaru doesn't appear in 「連れていく」 (Companion)</span></summary>
+            <div class="a"><p>This gimmick doesn't include the NyaNyaMaru avatar. Import NyaNyaMaru into the same project.</p>
+            <p>To take a modified one along, see “I want to take a modified NyaNyaMaru along” below.</p></div></details>
+          <details class="qa"><summary><span class="q">Q</span><span class="t">I want to take the NyaNyaMaru I use as my own avatar (already uploaded)</span></summary>
+            <div class="a"><p>Taking a NyaNyaMaru that you use in another project, or have already uploaded to VRChat, by importing it as-is is not supported.</p>
+            <p>To give it the same outfit, put the same outfit Prefab into 「追加衣装」 (Extra outfits) in the setup window.</p></div></details>
+          <details class="qa"><summary><span class="q">Q</span><span class="t">I want to take a modified NyaNyaMaru along</span></summary>
+            <div class="a"><p>You can take a modified NyaNyaMaru that's in a scene of the same project. Right-click it in the Hierarchy and choose <span class="ui">「連れ歩きギミック」→「このアバターを連れていく（にゃにゃまる）」</span> (Companion Gimmick → Take this avatar along). An 「追加衣装」 (Extra outfits) object is created inside it. Then press <span class="ui">「導入する」</span> (Install) in the setup window (or <span class="ui">「更新する」</span> (Update) if it's already installed) to apply it.</p>
+            <p>Color changes (swapped materials) and shape key adjustments carry over to the companion. To change outfits or accessories, put them in 「追加衣装」 (Extra outfits) inside that avatar.</p>
+            <p>Gimmicks built directly into that avatar's body (its Expression Menu, animations, etc.) are not used. Depending on the modification, expressions or motions may not display correctly.</p></div></details>
+          <details class="qa"><summary><span class="q">Q</span><span class="t">Can I install it together with other editions (MameKip, Nekochiyan, hamu, Miminoko, Mururu, etc.)?</span></summary>
+            <div class="a"><p>Yes. The NyaNyaMaru edition is a separate tool from the other editions (it goes into Assets/Pet_gimmick_Nyanya). It has its own setup window, and even in the same project, the editions don't touch each other's files, settings or menus. The versions don't need to match.</p>
+            <p>However, the gimmick is designed for one companion per avatar. Using the NyaNyaMaru edition together with another edition on the same avatar is not supported.</p></div></details>
+          <details class="qa"><summary><span class="q">Q</span><span class="t">I want to take two or more companions at once</span></summary>
+            <div class="a"><p>The gimmick is designed for one companion per avatar. Taking two or more at once (including using it together with other editions) is not supported.</p></div></details>
+          <details class="qa"><summary><span class="q">Q</span><span class="t">Does it work on Quest, Android or iOS?</span></summary>
+            <div class="a"><p>It's for the PC version of VRChat. Using it on Quest, Android or iOS avatars is not supported. If it doesn't work properly there, we may not be able to help.</p></div></details>
+        </div>
+      </div>
+
+      <div class="cat">
+        <h3>Walking, bipedal &amp; tail</h3>
+        <div>
+          <details class="qa"><summary><span class="q">Q</span><span class="t">How does it walk when following?</span></summary>
+            <div class="a"><p>It walks with NyaNyaMaru's own walk (on four legs), and runs after you when you move fast (it never glides along standing still).</p>
+            <p>Its leg movement matches the movement speed, but to avoid looking unnaturally fast, it's capped at NyaNyaMaru's walking tempo. When moving very fast, it follows sliding slightly instead of moving its legs too fast.</p></div></details>
+          <details class="qa"><summary><span class="q">Q</span><span class="t">I want it to walk on two legs (「二足歩行」 Bipedal)</span></summary>
+            <div class="a"><p>Turn on <span class="ui">「設定」→「二足歩行」</span> (Settings → Bipedal) in the Expression Menu, and it stands on two legs and walks or runs after you. Turn it off to go back to four legs. Others see it the same way, and it remembers your last choice.</p>
+            <p>Menu motions and idle motions are four-legged motions (even in bipedal mode, it gets back on four legs before doing them).</p></div></details>
+          <details class="qa"><summary><span class="q">Q</span><span class="t">I want its tail up</span></summary>
+            <div class="a"><p>Turn on <span class="ui">「設定」→「しっぽを立てる」</span> (Settings → Tail up) in the Expression Menu, and it holds its tail straight up. Normally the tail is relaxed (down behind it, with the tip slightly raised). Others see it the same way, and it remembers your last choice.</p>
+            <p>During menu motions and idle motions, the tail changes shape to match the motion.</p></div></details>
+          <details class="qa"><summary><span class="q">Q</span><span class="t">I don't want idle motions / I want to see more of them</span></summary>
+            <div class="a"><p>After it stops for a while, it does idle motions such as grooming, yawning and head rubs. If you don't want them, turn off <span class="ui">「設定」→「放置モーション」</span> (Settings → Idle motions) in the Expression Menu.</p>
+            <p>For 「頭をスリスリ」 (Head rub), it walks over according to how far away you are. When you're far away (for example, while 「その場で待つ」 Wait here is on), it looks up at you instead of walking.</p></div></details>
+          <details class="qa"><summary><span class="q">Q</span><span class="t">Its cheeks don't sway or can't be pinched while it's walking</span></summary>
+            <div class="a"><p>From Ver1.0.1, the cheek PhysBones are stopped while it's waiting, following you with its eyes, walking or running (so the cheeks don't sway too much from head turns and body bounces). During this time, the cheeks can't be pinched.</p>
+            <p>During menu motions, idle motions and while being petted, they sway as before.</p></div></details>
+          <details class="qa"><summary><span class="q">Q</span><span class="t">I don't want it to look at me</span></summary>
+            <div class="a"><p>Turn off <span class="ui">「設定」→「目線を追従する」</span> (Settings → Follow with eyes) in the Expression Menu.</p></div></details>
+        </div>
+      </div>
+
+      <div class="cat">
+        <h3>Display &amp; appearance</h3>
+        <div>
+          <details class="qa"><summary><span class="q">Q</span><span class="t">NyaNyaMaru turns pink / shows up in the face mirror</span></summary>
+            <div class="a"><p>After deleting and reinstalling the Pet_gimmick_Nyanya folder, or installing a new version, press <span class="ui">「更新する」</span> (Update) in the setup window. This rebuilds the face-mirror materials and more.</p></div></details>
+          <details class="qa"><summary><span class="q">Q</span><span class="t">Outfits show up in the face mirror</span></summary>
+            <div class="a"><p>Whether they show up depends mainly on how the outfit is made. Ordinary outfits made with lilToon or Poiyomi basically don't show up. They can show up in these cases:</p>
+            <p><strong>Outfits with shaders that don't support stencils</strong>: usually hidden, but they show up while you're right next to (overlapping) NyaNyaMaru. Switching to a shader such as lilToon and pressing <span class="ui">「更新する」</span> (Update) lets them be hidden.</p>
+            <p><strong>Non-mesh objects such as particles</strong>: they can't be hidden unless the shader supports stencils (the setup window tells you). Switch to a shader such as lilToon, or turn them off.</p>
+            <p>If items suddenly start showing up after a VRChat update, please let us know via BOOTH message.</p></div></details>
+          <details class="qa"><summary><span class="q">Q</span><span class="t">Expressions look wrong / don't show</span></summary>
+            <div class="a"><p>Expressions use NyaNyaMaru's own expressions. If your NyaNyaMaru is a different version, expressions may not display correctly. Reinstall the latest NyaNyaMaru, then press <span class="ui">「更新する」</span> (Update) in the setup window.</p></div></details>
+          <details class="qa"><summary><span class="q">Q</span><span class="t">Its position looks off on other people's screens</span></summary>
+            <div class="a"><p>Because of how VRChat syncing works, it may look slightly off on other people's screens (this can't be fully prevented). A few seconds after it stops, it re-aligns to the same position as on your screen.</p>
+            <p>If that doesn't fix it, turn 「表示」 (Show) in the Expression Menu off and back on. Its position and state are reset, and it reappears next to you.</p></div></details>
+          <details class="qa"><summary><span class="q">Q</span><span class="t">It goes through walls and furniture</span></summary>
+            <div class="a"><p>VRChat avatars can't use a world's wall or furniture collisions, so it may pass through objects.</p></div></details>
+          <details class="qa"><summary><span class="q">Q</span><span class="t">Petting makes it stop other motions</span></summary>
+            <div class="a"><p>While you pet its head or face, it shows its petted expression and stays still in place (following, wandering, idle motions, emoticons, etc. pause). This isn't a bug.</p>
+            <p>If you don't want petting to stop it, turn off <span class="ui">「設定」→「なでられたら反応する」</span> (Settings → React to head pats) in the Expression Menu (it will no longer react to petting either).</p></div></details>
+          <details class="qa"><summary><span class="q">Q</span><span class="t">The following NyaNyaMaru can't be seen in the Unity scene</span></summary>
+            <div class="a"><p>So that you don't see two of them in the scene, the one that actually follows you (“Nyanya_Companion”) is normally hidden. It's shown automatically in VRChat, so just upload as-is.</p></div></details>
+        </div>
+      </div>
+
+      <div class="cat">
+        <h3>Outfits</h3>
+        <div>
+          <details class="qa"><summary><span class="q">Q</span><span class="t">How do I change outfits?</span></summary>
+            <div class="a"><p>Dress it via 「連れ歩きにゃにゃまる（着せ替え用）」 (the dress-up copy), which is created inside your avatar when you install.</p>
+            <p>Drag &amp; drop the outfit or accessory Prefab you want into 「追加衣装」 (Extra outfits) in the setup window (no Setup Outfit needed). After changing outfits, press <span class="ui">「更新する」</span> (Update).</p></div></details>
+          <details class="qa"><summary><span class="q">Q</span><span class="t">An outfit doesn't fit properly</span></summary>
+            <div class="a"><p>Not every outfit or accessory is supported. If it doesn't work, try outfits or accessories made for NyaNyaMaru.</p></div></details>
+        </div>
+      </div>
+
+      <div class="cat">
+        <h3>Uploading &amp; settings</h3>
+        <div>
+          <details class="qa"><summary><span class="q">Q</span><span class="t">I can't upload because there are too many parameters</span></summary>
+            <div class="a"><p>This gimmick uses about 67 bits of synced parameters. You can't upload if the whole avatar exceeds 256 bits.</p>
+            <p>Turning off emoticons and wandering saves 3 bits each (<span class="path">Tools<span class="sep">›</span>連れ歩きギミック<span class="sep">›</span>詳しい設定（にゃにゃまる・上級者向け）</span> (Advanced settings)).</p></div></details>
+          <details class="qa"><summary><span class="q">Q</span><span class="t">What are the object and parameter names inside my avatar?</span></summary>
+            <div class="a"><p>A 「にゃにゃまる連れ歩きギミック」 object is created inside your avatar, containing 「連れ歩きにゃにゃまる（着せ替え用）」 (the dress-up copy) and “Nyanya_Companion”. Parameters, FX layers and generated files are named “Nyanya_…”.</p></div></details>
+          <details class="qa"><summary><span class="q">Q</span><span class="t">I want to replace or add motions or expressions</span></summary>
+            <div class="a"><p>Motions (「1回だけ」 Once, 「ずっと」 Loop, and idle motions) and expressions use the built-in ones. Replacing or adding them is not supported.</p></div></details>
+          <details class="qa"><summary><span class="q">Q</span><span class="t">I want to change its size</span></summary>
+            <div class="a"><p>Use 「大きさ」 (Size) in the Expression Menu. The starting height can be changed in <span class="path">Tools<span class="sep">›</span>連れ歩きギミック<span class="sep">›</span>詳しい設定（にゃにゃまる・上級者向け）</span> (Advanced settings).</p></div></details>
+        </div>
+      </div>
+
+      <div class="cat">
+        <h3>Updating &amp; removing</h3>
+        <div>
+          <details class="qa"><summary><span class="q">Q</span><span class="t">I want to update to a new version</span></summary>
+            <div class="a"><p>After downloading the new package from BOOTH and importing it, always press <span class="ui">「更新する」</span> (Update) in the setup window (<span class="path">Tools<span class="sep">›</span>連れ歩きギミック<span class="sep">›</span>導入する（にゃにゃまる）</span>).</p></div></details>
+          <details class="qa"><summary><span class="q">Q</span><span class="t">I want to remove the gimmick</span></summary>
+            <div class="a"><p>Press <span class="ui">「初期化する」</span> (Reset) in the setup window. To remove it completely, delete Assets/Pet_gimmick_Nyanya afterwards.</p></div></details>
+        </div>
+      </div>
+
+      <div class="cat">
+        <h3>Terms of use</h3>
+        <div>
+          <details class="qa"><summary><span class="q">Q</span><span class="t">Can I show it in photos, videos or streams?</span></summary>
+            <div class="a"><p>Yes, freely (including monetized content). Credit is optional.</p></div></details>
+          <details class="qa"><summary><span class="q">Q</span><span class="t">Can I modify it?</span></summary>
+            <div class="a"><p>You're free to modify the program. However, you can't distribute it, including modified versions. Problems caused by modifications are not supported.</p>
+            <p>Always follow NyaNyaMaru's terms of use regarding modification, simultaneous use and so on.</p></div></details>
+          <details class="qa"><summary><span class="q">Q</span><span class="t">Can I share it with friends?</span></summary>
+            <div class="a"><p>Redistributing, transferring, reselling or sharing this gimmick (the package, its files, or files created by installing it) is prohibited.</p></div></details>
+          <details class="qa"><summary><span class="q">Q</span><span class="t">Can I get a return or refund?</span></summary>
+            <div class="a"><p>As this is a digital product, we can't accept returns or refunds for personal reasons. Bugs are fixed through updates.</p></div></details>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="contact" id="contact" aria-labelledby="contact-h">
+    <h2 id="contact-h">How to contact us</h2>
+    <p>If your problem isn't solved, please send a message to the shop 「好好MART」 on BOOTH.</p>
+    <ol class="flow">
+      <li>Log in to BOOTH</li>
+      <li>Send a message from the 「好好MART」 shop page</li>
+      <li>Copy the template below, fill in what you can, and send it</li>
+    </ol>
+    <a class="shop" href="https://hollowhao.booth.pm/" target="_blank" rel="noopener">Open the 好好MART shop page</a>
+
+    <div class="tpl">
+      <div class="tpl-head"><span>Inquiry template</span><button type="button" id="copy">Copy</button></div>
+<pre id="tpl-text">[Product] NyaNyaMaru edition
+[Gimmick version] Ver (shown in the setup window)
+[Unity version]
+[VRChat SDK version]
+[Modular Avatar version]
+[NyaNyaMaru avatar version]
+[Your avatar]
+[Problem] (what you did, and what happened)
+[What you tried]
+[Console errors] (copy and paste the red error text)</pre>
+    </div>
+
+    <ul class="notes">
+      <li>Replies may take a few days. We reply in the order messages arrive.</li>
+      <li><strong>This product is unofficial</strong> (not official or endorsed by the creator of NyaNyaMaru). Please do not contact the creator of NyaNyaMaru about this gimmick.</li>
+      <li>Problems caused by modifications are not supported.</li>
+      <li>Updates and other news are posted on X (<a href="https://x.com/hollowhao" target="_blank" rel="noopener">@hollowhao</a>).</li>
+    </ul>
+  </section>
+
+  <footer>
+    <p>Made by Hao (好好MART)</p>
+    <div class="links">
+      <a href="./">Choose a category</a>
+      <a href="https://hollowhao.booth.pm/" target="_blank" rel="noopener">BOOTH</a>
+      <a href="https://x.com/hollowhao" target="_blank" rel="noopener">X @hollowhao</a>
+    </div>
+    <p>Content as of Ver1.0.0.</p>
+  </footer>
+</div>
+
+<script>
+(function () {
+  var q = document.getElementById('q');
+  var nohit = document.getElementById('nohit');
+  var cats = Array.prototype.slice.call(document.querySelectorAll('.cat'));
+  function norm(s) { return (s || '').normalize('NFKC').toLowerCase().replace(/\s+/g, ''); }
+  function filter() {
+    var v = norm(q.value);
+    var any = false;
+    cats.forEach(function (c) {
+      var shown = 0;
+      c.querySelectorAll('details').forEach(function (d) {
+        var hit = !v || norm(d.textContent).indexOf(v) >= 0;
+        d.hidden = !hit;
+        if (hit) shown++;
+        if (v && hit && !d.open) { d.open = true; d.dataset.auto = '1'; }
+        if (!v && d.dataset.auto) { d.open = false; delete d.dataset.auto; }
+      });
+      c.hidden = shown === 0;
+      if (shown) any = true;
+    });
+    nohit.hidden = any;
+  }
+  q.addEventListener('input', filter);
+
+  var btn = document.getElementById('copy');
+  var pre = document.getElementById('tpl-text');
+  var timer = null;
+  function say(t, ms) {
+    btn.textContent = t;
+    clearTimeout(timer);
+    timer = setTimeout(function () { btn.textContent = 'Copy'; }, ms);
+  }
+  function selectText() {
+    try {
+      var r = document.createRange(); r.selectNodeContents(pre);
+      var s = window.getSelection(); s.removeAllRanges(); s.addRange(r);
+    } catch (e) {}
+    say('Selected. Please copy it', 3500);
+  }
+  btn.addEventListener('click', function () {
+    var text = pre.textContent;
+    if (navigator.clipboard && navigator.clipboard.writeText) {
+      navigator.clipboard.writeText(text).then(function () { say('Copied', 2000); }, selectText);
+    } else {
+      selectText();
+    }
+  });
+})();
+</script>
+
+</body>
+</html>
